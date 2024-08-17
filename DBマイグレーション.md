@@ -18,5 +18,12 @@
 
 * オープンソースと活発なコミュニティサポート
 
+## Atlasの使い方
+### cloudにプロジェクトを作る  
+Atlasの設定ファイルがあるディレクトリで実行
+
+`atlas migrate push <project> --dev-url "docker://mysql/8/dev"`
+  
+
 ## 参考
 [Go製モダンマイグレーションツールのAtlasを使用してみた](https://zenn.dev/jy8752/articles/f9fda2379b57f5)
