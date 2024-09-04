@@ -6,3 +6,5 @@ MySQLを使うサービスことが多かったのでPostgreSQLを使って知�
 
 ## MySQLとの比較
 https://techblog.raccoon.ne.jp/archives/1627262796.html
+https://zenn.dev/mpyw/articles/rdb-ids-and-timestamps-best-practices
+https://www.integrate.io/jp/blog/postgresql-vs-mysql-which-one-is-better-for-your-use-case-ja/
