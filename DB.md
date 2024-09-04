@@ -1,10 +1,9 @@
 # DBについて
-PostgreSQLを使う
+MySQLを使う
 
-## PostgreSQL選定理由
-* MySQLを使うサービスことが多かったのでPostgreSQLを使って知見を深める
-* MySQLの読み取り負荷優位性は個人アプリなので必要ない
-* MySQLにはタイムスタンプ問題がある
+## 選定理由
+* PostgreSQLの高機能は必要ない
+* WebサービスではMySQLを使うことが多い
 
 ## 参考
 * https://techblog.raccoon.ne.jp/archives/1627262796.html  
