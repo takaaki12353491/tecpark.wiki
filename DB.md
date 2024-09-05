@@ -12,7 +12,7 @@ MySQLを使う
 * https://zenn.dev/mpyw/articles/rdb-ids-and-timestamps-best-practices  
 * https://www.integrate.io/jp/blog/postgresql-vs-mysql-which-one-is-better-for-your-use-case-ja/  
 
-## migrationについて
+## マイグレーションについて
 [Atlas](https://github.com/ariga/atlas)を使う
 
 ### Atlasの選定理由
