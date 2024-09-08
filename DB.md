@@ -1,7 +1,8 @@
 # DBについて
-MySQLを使う
+* MySQLを使う
+* マイグレーションに[Atlas](https://github.com/ariga/atlas)を使う
 
-## MySQLについて
+## MySQL
 
 ### 選定理由
 * PostgreSQLの高機能は必要ない
@@ -12,10 +13,8 @@ MySQLを使う
 * [Postgres と MySQL における id, created_at, updated_at に関するベストプラクティス](https://zenn.dev/mpyw/articles/rdb-ids-and-timestamps-best-practices)
 * [PostgreSQL と MySQL の決定的な違い](https://www.integrate.io/jp/blog/postgresql-vs-mysql-which-one-is-better-for-your-use-case-ja/)
 
-## マイグレーションについて
-[Atlas](https://github.com/ariga/atlas)を使う
-
-### Atlasの選定理由
+## Atlas
+### 選定理由
 * 宣言的とバージョン管理型の両方に対応。両者を組み合わせてVersioned Migration Authoringを実現できる。
   * 宣言的モードを使用して、現在のデータベーススキーマとターゲットスキーマを比較し、安全にマイグレーションを自動生成する。
   * 宣言的は移行が簡単だが安全性に難がある。
