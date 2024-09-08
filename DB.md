@@ -8,9 +8,9 @@ MySQLを使う
 * WebサービスではMySQLを使うことが多い
 
 ### 参考
-* https://techblog.raccoon.ne.jp/archives/1627262796.html  
-* https://zenn.dev/mpyw/articles/rdb-ids-and-timestamps-best-practices  
-* https://www.integrate.io/jp/blog/postgresql-vs-mysql-which-one-is-better-for-your-use-case-ja/  
+* [MySQLでプライマリキーをUUIDにする前に知っておいて欲しいこと](https://techblog.raccoon.ne.jp/archives/1627262796.html)
+* [Postgres と MySQL における id, created_at, updated_at に関するベストプラクティス](https://zenn.dev/mpyw/articles/rdb-ids-and-timestamps-best-practices)
+* [PostgreSQL と MySQL の決定的な違い](https://www.integrate.io/jp/blog/postgresql-vs-mysql-which-one-is-better-for-your-use-case-ja/)
 
 ## マイグレーションについて
 [Atlas](https://github.com/ariga/atlas)を使う
