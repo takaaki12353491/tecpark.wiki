@@ -24,10 +24,13 @@
 
 * MySQLに対応している。
 
-### Atlasの使い方
+### Tips
 #### Atlas Cloudにプロジェクトを作る  
 Atlasの設定ファイルがあるディレクトリで実行  
 `atlas migrate push <project> --dev-url "docker://mysql/8/dev"`
+
+#### GitHub Actionsとの連携
+[bot](https://tecpark.atlasgo.cloud/settings/bots)を作成してtokenを発行し、GitHubのsecretsに登録する
 
 ### 参考
 [Go製モダンマイグレーションツールのAtlasを使用してみた](https://zenn.dev/jy8752/articles/f9fda2379b57f5)
