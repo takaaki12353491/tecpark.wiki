@@ -18,7 +18,7 @@
 * 宣言的とバージョン管理型の両方に対応。両者を組み合わせてVersioned Migration Authoringを実現できる。
   * 宣言的モードを使用して、現在のデータベーススキーマとターゲットスキーマを比較し、安全にマイグレーションを自動生成する。
 * Gormと連携できる。
-* Atlas Cloudが便利
+* [Atlas Cloud](https://atlasgo.io/cloud/getting-started)が便利
   * ER図やスキーマを確認できる
 * 他サービスや統合しやすい。
   * [Gorm](https://atlasgo.io/guides/orms/gorm)
