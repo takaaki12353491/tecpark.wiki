@@ -17,12 +17,12 @@
 ### 選定理由
 * 宣言的とバージョン管理型の両方に対応。両者を組み合わせてVersioned Migration Authoringを実現できる。
   * 宣言的モードを使用して、現在のデータベーススキーマとターゲットスキーマを比較し、安全にマイグレーションを自動生成する。
-  * 宣言的は移行が簡単だが安全性に難がある。
-  * バージョン管理型は安全だが煩わしい。
-　　
-* gormと連携できる。
-
-* MySQLに対応している。
+* Gormと連携できる。
+* Atlas Cloudが便利
+  * ER図やスキーマを確認できる
+* 他サービスや統合しやすい。
+  * [Gorm](https://atlasgo.io/guides/orms/gorm)
+  * [GitHub Actions](https://atlasgo.io/integrations/github-actions)
 
 ### Tips
 #### Atlas Cloudにプロジェクトを作る  
