@@ -1,1 +1,2 @@
-Welcome to the tecpark wiki!
+# 苦労したこと
+* TerraformのmoduleをAWSのサービス単位でまとめていたが、相互依存が発生するなど依存関係が複雑になったのでライフサイクル単位で作り直すことになった
