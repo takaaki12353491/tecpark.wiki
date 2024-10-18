@@ -1,20 +1,18 @@
-# DBについて
+# RDB
+## 選定
 * MySQLを使う
 * マイグレーションに[Atlas](https://github.com/ariga/atlas)を使う
-
-## MySQL
-
-### 選定理由
-* PostgreSQLの高機能は必要ない
+* PostgreSQLで欲しい機能が見つからなかった
 * WebサービスではMySQLを使うことが多い
 
-### 参考
+## 参考
 * [MySQLでプライマリキーをUUIDにする前に知っておいて欲しいこと](https://techblog.raccoon.ne.jp/archives/1627262796.html)
 * [Postgres と MySQL における id, created_at, updated_at に関するベストプラクティス](https://zenn.dev/mpyw/articles/rdb-ids-and-timestamps-best-practices)
 * [PostgreSQL と MySQL の決定的な違い](https://www.integrate.io/jp/blog/postgresql-vs-mysql-which-one-is-better-for-your-use-case-ja/)
 
-## Atlas
-### 選定理由
+# マイグレーション
+## 選定
+* Atlasを使う
 * 宣言的とバージョン管理型の両方に対応。両者を組み合わせてVersioned Migration Authoringを実現できる。
   * 宣言的モードを使用して、現在のデータベーススキーマとターゲットスキーマを比較し、安全にマイグレーションを自動生成する。
 * Gormと連携できる。
@@ -24,13 +22,13 @@
   * [Gorm](https://atlasgo.io/guides/orms/gorm)
   * [GitHub Actions](https://atlasgo.io/integrations/github-actions)
 
-### Tips
-#### Atlas Cloudにプロジェクトを作る  
+## Tips
+### Atlas Cloudにプロジェクトを作る  
 Atlasの設定ファイルがあるディレクトリで実行  
 `atlas migrate push <project> --dev-url "docker://mysql/8/dev"`
 
-#### GitHub Actionsとの連携
+### GitHub Actionsとの連携
 [bot](https://tecpark.atlasgo.cloud/settings/bots)を作成してtokenを発行し、GitHubのsecretsに登録する
 
-### 参考
+## 参考
 [Go製モダンマイグレーションツールのAtlasを使用してみた](https://zenn.dev/jy8752/articles/f9fda2379b57f5)
