@@ -5,6 +5,12 @@
 * PostgreSQLで欲しい機能が見つからなかった
 * WebサービスではMySQLを使うことが多い
 
+## MySQL
+* 使い慣れている
+
+## PostgreSQL
+* RLSがある
+
 ## 参考
 * [MySQLでプライマリキーをUUIDにする前に知っておいて欲しいこと](https://techblog.raccoon.ne.jp/archives/1627262796.html)
 * [Postgres と MySQL における id, created_at, updated_at に関するベストプラクティス](https://zenn.dev/mpyw/articles/rdb-ids-and-timestamps-best-practices)
