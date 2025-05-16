@@ -1,12 +1,8 @@
 # RDB
-## 選定
-* MySQLを使う
-* マイグレーションに[Atlas](https://github.com/ariga/atlas)を使う
-* PostgreSQLで欲しい機能が見つからなかった
-* WebサービスではMySQLを使うことが多い
 
 ## MySQL
 * 使い慣れている
+* [MYSQLのパーティショニングについて](https://zenn.dev/southan/articles/abeefbc78f6f61)
 
 ## PostgreSQL
 * RLSがある
