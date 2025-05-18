@@ -1,8 +1,8 @@
 # RDB
 
 ## MySQL
-* 使い慣れている
 * [MYSQLのパーティショニングについて](https://zenn.dev/southan/articles/abeefbc78f6f61)
+* [B-treeインデックス入門](https://qiita.com/kiyodori/items/f66a545a47dc59dd8839)
 
 ## PostgreSQL
 * RLSがある
