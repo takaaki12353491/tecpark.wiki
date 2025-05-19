@@ -3,6 +3,7 @@
 ## MySQL
 * [MYSQLのパーティショニングについて](https://zenn.dev/southan/articles/abeefbc78f6f61)
 * [B-treeインデックス入門](https://qiita.com/kiyodori/items/f66a545a47dc59dd8839)
+* [なぜBTreeがIndexに使われているのか](https://blog.h13i32maru.jp/entry/2012/07/01/000000)
 
 ## PostgreSQL
 * RLSがある
